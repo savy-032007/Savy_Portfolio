@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shourya Vilas Waydande- AI/ML Portfolio(CC) </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Scanlines Effect-->
+    <div class="scanlines"></div>
+
+    <!--Hero Section-->
+    <section id="home" class="hero">
+        <div class="grid-background"></div>
+        
+        
+        <!--Floating Icons-->
+        <div class="floating-icons">
+            <div class="float-icon" style="left: 10%; top:20%;" data-delay="0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+        </div>
+        <div class="float-icon" style="left:85%; top: 15%" data-delay="0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 12 2"></polygon>
+            </svg>
+        </div>
+        <div class="float-icon" style="left: 15%; top: 75%;" data-delay="1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+            </svg>
+        </div>
+        <div class="float-icon" style="left: 80%; top:70%;" data-delay="1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path>
+                <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 25 25 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path>
+            </svg>
+        </div>
+        </div>
+
+        <!-- Particles Container-->
+         <div class="particles" id="particles"></div>
+
+         <!-- Glowing Orbs -->
+          <div class="glow-orb orb-1"></div>
+          <div class="glow-orb orb-2"></div>
+
+          <div class="hero-content">
+            <div class="terminal-badge fade-in" style="animation-delay:0s;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="4 17 10 11 4 5"></polyline>
+                    <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+                <span>SYSTEM ONLINE</span>
+            </div>
+
+          </div>
+          <h1 class="hero-title fade-in" style="animation-delay:0.2s;">
+            <span class="gradient-text">AI/ML DEVELOPER</span>
+          </h1>
+
+          <h2 class="hero-name fade-in" style="animation-delay:0.3s;">
+            Shourya Waydande
+          </h2>
+          <p class="hero-tagline fade-in" style="animation-delay:0.5s;">
+            Training models. Breaking limits. Building the future.
+          </p>
+
+          
+          <div class="profile-wrap fade-in"><img src="portfolio photo.jpeg" style='width: 200px; height:200px; border-radius:50%;object-fit: cover;' ></div>
+
+          <div class="hero-buttons fade-in" style="animation-delay: 0.7s;">
+            <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View Projects</button>
+            <button class="btn-secondary" onclick= "openPreview()">Download CV</button>
+            <!-- Preview Container -->
+<div id="previewBox" style="display:none;">
+
+  <!-- PDF Preview -->
+  <iframe id="pdfViewer" src="My_Resume.pdf" width="600" height="400"></iframe>
+  <br>
+
+  <!-- Buttons -->
+  <button onclick="closePreview()">Close</button>
+
+  <a href="My_Resume.pdf" download>
+    <button>Download</button>
+  </a>
+
+</div>
+
+<script>
+  function openPreview() {
+    document.getElementById("previewBox").style.display = "block";
+  }
+
+  function closePreview() {
+    document.getElementById("previewBox").style.display = "none";
+  }
+</script>
+
+
+
+          </div>
+
+            <div class="cpu-icon fade-in" style="animation-delay: 1s;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="pulse">
+                    <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                    <rect x="9" y="9" width="6" height="6"></rect>
+                    <line x1="9" y1="1" x2="9" y2="4"></line>
+                    <line x1="15" y1="1" x2="15" y2="4"></line>
+                    <line x1="9" y1="20" x2="9" y2="23"></line>
+                    <line x1="15" y1="20" x2="15" y2="23"></line>
+                    <line x1="20" y1="9" x2="23" y2="9"></line>
+                    <line x1="20" y1="14" x2="23" y2="14"></line>
+                    <line x1="1" y1="9" x2="4" y2="9"></line>
+                    <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+<!--About Me-->
+
+
+<section id="about">
+
+  <!-- Header -->
+  <div>
+    <p class="section-label">My Profile</p>
+    <h2 class="section-title" data-text="ABOUT ME">ABOUT ME</h2>
+    <div class="title-underline"></div>
+  </div>
+
+  <!-- Grid -->
+  <div class="about-grid">
+
+    <!-- PANEL 1 : BIO -->
+    <div class="panel">
+      <div class="panel-corner-bl"></div>
+      <div class="panel-inner">
+
+        <div class="panel-header">
+          <div class="panel-icon">👤</div>
+          <span class="panel-title-text">Identity</span>
+          <span class="panel-tag">Primary</span>
+        </div>
+
+        <div class="bio-status">
+          <div class="status-dot"></div>
+          <span class="status-text">SYSTEM ACTIVE</span>
+        </div>
+
+        <p class="bio-name"><span>Shourya</span> Vilas Waydande</p>
+        <p class="bio-role">AIML Student &amp; Developer</p>
+
+        <p class="bio-text">
+          An Artificial Intelligence &amp; Machine Learning student with a strong interest in
+          building smart and impactful solutions. Passionate about technology, problem-solving,
+          and continuous learning — turning concepts into real-world applications.
+        </p>
+
+        <div class="bio-stats">
+          <div class="stat-box">
+            <span class="stat-num">4+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Tools</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">5</span>
+            <span class="stat-label">Languages</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PANEL 2 : ATTRIBUTES -->
+    <div class="panel">
+      <div class="panel-corner-bl"></div>
+      <div class="panel-inner">
+
+        <div class="panel-header">
+          <div class="panel-icon">⚡</div>
+          <span class="panel-title-text">Attributes</span>
+          <span class="panel-tag">Core</span>
+        </div>
+
+        <div class="identity-row">
+          <span class="id-index">01</span>
+          <span class="id-label">Focus</span>
+          <span class="id-value"><strong>AI &amp; Machine Learning</strong></span>
+        </div>
+        <div class="identity-row">
+          <span class="id-index">02</span>
+          <span class="id-label">Drive</span>
+          <span class="id-value">Building <strong>smart, impactful solutions</strong></span>
+        </div>
+        <div class="identity-row">
+          <span class="id-index">03</span>
+          <span class="id-label">Mindset</span>
+          <span class="id-value"><strong>Continuous</strong> learner &amp; innovator</span>
+        </div>
+        <div class="identity-row">
+          <span class="id-index">04</span>
+          <span class="id-label">Mode</span>
+          <span class="id-value">Exploring tools, developing <strong>novel ideas</strong></span>
+        </div>
+        <div class="identity-row">
+          <span class="id-index">05</span>
+          <span class="id-label">Status</span>
+          <span class="id-value id-available">● <strong>Available for opportunities</strong></span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PANEL 3 : EDUCATION (full width) -->
+    <div class="panel">
+      <div class="panel-corner-bl"></div>
+      <div class="panel-inner">
+
+        <div class="panel-header">
+          <div class="panel-icon">🎓</div>
+          <span class="panel-title-text">Education Log</span>
+          <span class="panel-tag">Academic</span>
+        </div>
+
+        <div class="edu-grid">
+
+          <!-- School -->
+          <div class="edu-card">
+            <p class="edu-level">Level 01 — Schooling</p>
+            <p class="edu-institution">Shri Dnyansai Vidyalaya &amp; Junior College</p>
+            <p class="edu-course">School &amp; Junior College Education</p>
+            <div class="edu-badge completed">
+              <span class="dot"></span> Completed
+            </div>
+            <div class="edu-progress">
+              <div class="progress-label">
+                <span>PROGRESS</span><span>100%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill p100"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Undergraduate -->
+          <div class="edu-card">
+            <p class="edu-level">Level 02 — Undergraduate</p>
+            <p class="edu-institution">MIT Academy of Engineering</p>
+            <p class="edu-course">B.E. — Artificial Intelligence &amp; Machine Learning</p>
+            <div class="edu-badge active">
+              <span class="dot"></span> In Progress
+            </div>
+            <div class="edu-progress">
+              <div class="progress-label">
+                <span>PROGRESS</span><span>~60%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill p60"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Terminal footer -->
+  <div class="terminal-footer">
+    <span class="prompt">savy@portfolio:~$</span>
+    <span class="cmd">cat about.json | grep "mission"</span>
+    <span class="cursor"></span>
+  </div>
+
+</section>
+
+<script src="about.js"></script>
+<!--Skills Section-->
+ <section id="skills" class="skills">
+    <div class="code-rain" id="codeRain"></div>
+ 
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title pulse-glow">SKILL SET</h2>
+            <p class="section-subtitle">LEVEL 99 --MAXED OUT-- </p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card" data-color="cyan">
+                <div class="skill-glow"></div>
+                <div class="skill-icon rotating-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path>
+                            <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path>
+                        </svg>
+                </div>
+
+                <h3 class="skill-title">PROGRAMMING</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>HTML</div>
+                        <div class="skill-item"><span class="skill-dot"></span>CSS</div>
+                        <div class="skill-item"><span class="skill-dot"></span>JavaScript</div>
+                        <div class="skill-item"><span class="skill-dot"></span>C language</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Python</div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-color="purple">
+                    <div class="skill-glow"></div>
+                    <div class="skill-icon rotating-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">DATA & TOOLS</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>SQL</div>
+                        <div class="skill-item"><span class="skill-dot"></span>NumPy</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Git</div>
+                        <div class="skill-item"><span class="skill-dot"></span>AWS</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Power BI</div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-color="pink">
+                    <div class="skill-glow"></div>
+                    <div class="skill-icon rotating-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">SOFT SKILLS</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>Communication</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Understanding</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Work Ethic</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Logical Reasoning</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Leadership</div>
+                    </div>
+                </div>
+                
+                <div class="skill-card" data-color="green">
+                    <div class="skill-glow"></div>
+                    <div class="skill-icon rotating-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>English</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Marathi</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Hindi</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Sanskrit</div>
+                        <div class="skill-item"><span class="skill-dot"></span>German</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+     <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title pulse-glow" style="animation-delay: 0.5s;">MY PROJECTS</h2>
+                <p class="section-subtitle">MISSION ARCHIVES</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-status completed">COMPLETED</div>
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1550792436-181701c71f63?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fG51cnNlJTIwY2FsbGluZyUyMHN5c3RlbXxlbnwwfHwwfHx8MA%3D%3D" alt="NURSE CALLING SYSTEM">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">NURSE CALLING SYSTEM</h3>
+                        <p class="project-description">Developed a comprehensive Nurse Calling System software designed to bridge communication gaps between patients and caregivers.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Flask</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="project-btn btn-code">CODE</button>
+                            <button class="project-btn btn-demo">DEMO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-status live">LIVE</div>
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1520333789090-1afc82db536a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHVzaW5nJTIwcGhvbmV8ZW58MHx8MHx8fDA%3D" alt="Sentiment Analysis">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">COGNIFY DISTRACTION FREE SOFTWARE</h3>
+                        <p class="project-description">Cognify is a productivity-focused software application designed to turn any static content (PDFs, websites, articles) into interactive, audio-visual learning experiences.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">BERT</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="project-btn btn-code">CODE</button>
+                            <button class="project-btn btn-demo">DEMO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-status in-progress">IN_PROGRESS</div>
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80" alt="Object Detection">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Object Detection System</h3>
+                        <p class="project-description">YOLO-based real-time object detection for autonomous systems. 60 FPS performance on edge devices.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">YOLOv8</span>
+                            <span class="tech-tag">CUDA</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="project-btn btn-code">CODE</button>
+                            <button class="project-btn btn-demo">DEMO</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-status completed">COMPLETED</div>
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1507099985932-87a4520ed1d5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cHJvZHVjdGl2ZXxlbnwwfHwwfHx8MA%3D%3D" alt="Game AI">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">HABIT TRACKER</h3>
+                        <p class="project-description">A full-stack, responsive web application designed to help users build and maintain positive habits by tracking daily activities, visualizing progress, and providing motivational triggers.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">OpenAI Gym</span>
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">NumPy</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="project-btn btn-code">CODE</button>
+                            <button class="project-btn btn-demo">DEMO</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Section -->
+     <section id="certifications">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="section-header">
+      <div class="section-tag">// CREDENTIALS DATABASE</div>
+      <h2 class="section-title">CERTIFI<span class="highlight">CATIONS</span></h2>
+    </div>
+    <div class="section-divider">
+      <span class="divider-icon">◈ VERIFIED ACHIEVEMENTS ◈</span>
+    </div>
+
+    <!-- Cards injected by JS -->
+    <div class="cert-grid" id="certGrid"></div>
+
+  </div>
+</section>
+
+<!-- ════════════ LIGHTBOX ════════════ -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-wrap">
+    <button class="lb-close-btn" id="lbClose">[ ESC / CLOSE ]</button>
+    <div class="lb-img-frame">
+      <img id="lbImg" src="" alt="Certificate"/>
+    </div>
+    <div class="lb-meta" id="lbMeta"></div>
+    <div class="lb-controls">
+      <button class="lb-nav-btn" id="lbPrev">◀ PREV</button>
+      <button class="lb-nav-btn" id="lbNext">NEXT ▶</button>
+    </div>
+  </div>
+</div>
+
+<script src="certifications.js"></script>     
+
+    <!-- Contact Section-->
+     <section id="contact" class="contact">
+        <div class="floating-orb contact-orb-1"></div>
+        <div class="floating-orb contact-orb-2"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title pulse-glow" style="animation-delay: 1s;">CONNECT VIA</h2>
+                <p class="section-subtitle">ESTABLISH CONNECTION</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="social-links">
+                        <h3 class="contact-heading">Social Links</h3>
+                        <button class="social-link" data-color="purple">
+                            <svg class="wiggle-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                            <a href="https://github.com/savy-032007" target="_blank" class="social-link">savy-032007</a>
+                        </button>
+                        <button class="social-link" data-color="blue">
+                            <svg class="wiggle-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                            <a href="https://linkedin.com/in/savyway0307" target="_blank" class="social-link" data-color="blue">savyway0307</a>
+                        </button>
+                        
+                        
+                        <button class="social-link" data-color="black">
+                            
+                        <a href="tel:8446035590">
+                        <svg class="wiggle-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+                        <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 01.94-.27c1.01.3 2.1.47 3.25.47a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.15.17 2.24.47 3.25a1 1 0 01-.27.94l-2.2 2.2z"/>
+                        </svg>
+                        +91 8446035590
+                        </a>
+</button>
+
+
+                        <button class="social-link" data-color="pink">
+                            <svg class="wiggle-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <a href="mailto:www.savy0307@gmail.com">www.savy0307@gmail.com</a>
+                        </button>
+                    </div>
+
+                    <div class="status-card">
+                        <h3 class="contact-heading">Status</h3>
+                        <div class="status-indicator">
+                            <div class="status-dot"></div>
+                            <span>Available for opportunities</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                            
+
+            <div class="footer">
+                <p>© 2026 AI/ML Portfolio • Coded with passion and caffeine</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <button class="nav-item active" data-section="home">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span class="nav-tooltip">Home</span>
+        </button>
+        <button class="nav-item active" data-section="about">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+            </svg>
+            <span class="nav-tooltip">About</span>
+        </button>
+        <button class="nav-item" data-section="skills">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span class="nav-tooltip">Skills</span>
+        </button>
+        <button class="nav-item" data-section="projects">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span class="nav-tooltip">Projects</span>
+        </button>
+        <button class="nav-item active" data-section="certifications">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+            <span class="nav-tooltip">Certifications</span>
+        </button>
+        <button class="nav-item" data-section="contact">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span class="nav-tooltip">Contact</span>
+        </button>
+        <div class="nav-indicator"></div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
